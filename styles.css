@@ -269,6 +269,15 @@ label {
   margin-bottom: 0.35rem;
 }
 
+.field-hint {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 400;
+  margin-top: 0.2rem;
+  opacity: 0.9;
+}
+
 input[type="text"],
 input[type="password"],
 select,
