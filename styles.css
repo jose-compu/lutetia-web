@@ -464,6 +464,20 @@ textarea {
   margin: 0;
 }
 
+.truncated-banner {
+  margin: 0 0 0.75rem 0;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #9e6a03;
+  border-radius: 6px;
+  background: #2a2314;
+  color: #e3b341;
+  font-size: 0.85rem;
+}
+
+.truncated-banner.hidden {
+  display: none;
+}
+
 .output-wrapper {
   background: #0d1117;
   border: 1px solid var(--border);
